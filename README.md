@@ -201,4 +201,4 @@ http://localhost:3000
 
 ---
 
-Built using Next.js, Gemini AI, Supabase, Prisma, Clerk, Sandpack, and Cline SDK.
+Built using Next.js, Groq API, Supabase, Prisma, Clerk, Sandpack, and Cline SDK.
